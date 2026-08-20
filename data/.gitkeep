@@ -1,0 +1,2 @@
+This file just keeps the data/ folder present in version control and in the zip.
+db.json is created automatically here the first time the server runs.
